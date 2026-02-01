@@ -100,3 +100,21 @@ a {
   font-weight: 400;
   font-size: 18px;
 }
+
+.quote {
+  padding: 90px 220px;
+  background-color: #e5e7eb;
+}
+
+.quote-text {
+  font-size: 36px;
+  font-weight: 300;
+  color: #1f2937;
+}
+
+.quote-author {
+  font-weight: 900;
+  font-size: 22px;
+  margin-top: 25px;
+  text-align: right;
+}
