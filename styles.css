@@ -23,7 +23,7 @@ a {
   background-color: #1f2937;
   color: #f1faf8;
   font-size: 24px;
-  padding: 20px 260px;
+  padding: 20px 220px;
   display: flex;
   justify-content: space-between;
 }
@@ -37,7 +37,33 @@ a {
 
 .hero {
   background-color: #1f2937;
-  padding: 80px 260px;
+  padding: 80px 220px;
   display: flex;
+  gap: 100px;
   justify-content: space-between;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 900;
+  color: #f9faf9;
+}
+
+.hero-paragraph {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-image {
+  width: 350px;
+  height: auto;
+}
+
+.hero-button {
+  background-color: #3882f6;
+  color: #e5e7eb;
+  padding: 10px 30px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
 }
