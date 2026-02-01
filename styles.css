@@ -118,3 +118,12 @@ a {
   margin-top: 25px;
   text-align: right;
 }
+
+.footer {
+  background-color: #1f2937;
+  padding: 40px 0;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
