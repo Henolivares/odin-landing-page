@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-family: Roboto, "Open Sans", sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  font-size: inherit;
+  color: inherit;
+  font-family: inherit;
+  text-decoration: none;
+}
+
+.header {
+  background-color: #1f2937;
+  color: #f1faf8;
+  font-size: 24px;
+  padding: 20px 260px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-list {
+  font-size: 18px;
+  color: #e5e7eb;
+  display: flex;
+  gap: 25px;
+}
+
+.hero {
+  background-color: #1f2937;
+  padding: 80px 260px;
+  display: flex;
+  justify-content: space-between;
+}
